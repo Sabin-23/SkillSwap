@@ -1,4 +1,4 @@
-# SkillSwap — Learn, Teach, Exchange
+# SkillSwap: Learn, Teach, Exchange
 
 **SkillSwap** is a web-based platform that connects people who want to learn new skills with people who can teach them. Users can share their expertise, discover learning opportunities, exchange skills, and earn points by helping others learn.
 
